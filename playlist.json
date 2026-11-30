@@ -886,5 +886,11 @@
     "nome": "Shake It Off Taylors Version",
     "artista": "Taylor Swift",
     "categoria": "Pop/Rap"
+  },
+  {
+    "pasta": "musicas/coldrainryo/mayday-feat-ryo",
+    "nome": "MAYDAY feat. Ryo",
+    "artista": "coldrainRyo",
+    "categoria": "Anime/Geek"
   }
 ]
