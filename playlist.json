@@ -910,5 +910,11 @@
     "nome": "Heretic",
     "artista": "Avenged Sevenfold",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/avenged-sevenfold/sidewinder",
+    "nome": "Sidewinder",
+    "artista": "Avenged Sevenfold",
+    "categoria": "Rock/Metal"
   }
 ]
