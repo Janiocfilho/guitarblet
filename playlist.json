@@ -904,5 +904,11 @@
     "nome": "TORE UP Guitar Remix",
     "artista": "Don Toliver",
     "categoria": "Pop/Rap"
+  },
+  {
+    "pasta": "musicas/avenged-sevenfold/heretic",
+    "nome": "Heretic",
+    "artista": "Avenged Sevenfold",
+    "categoria": "Rock/Metal"
   }
 ]
