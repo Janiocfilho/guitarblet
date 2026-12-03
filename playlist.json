@@ -916,5 +916,11 @@
     "nome": "Sidewinder",
     "artista": "Avenged Sevenfold",
     "categoria": "Rock/Metal"
+  },
+  {
+    "pasta": "musicas/bumblefoot/chopin-waltz-op64-no2",
+    "nome": "Chopin Waltz Op64 No2",
+    "artista": "Bumblefoot",
+    "categoria": "Anime/Geek"
   }
 ]
